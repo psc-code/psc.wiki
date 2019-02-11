@@ -76,8 +76,6 @@ jsrun -n 256 -g 1 -c 1 -a 1  ./psc_flatfoil_yz \
     --mrc_io_nr_writers 8 \
     \
     --mrc_domain_curve_type hilbert \
-    \
-    2>&1 | tee $OUTFILE
 
 ```
 
